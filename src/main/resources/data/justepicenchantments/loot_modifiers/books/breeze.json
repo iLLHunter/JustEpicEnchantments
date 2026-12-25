@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "justepicenchantments:enchantment_enabled",
+      "enchantment": "anti_invisibility"
+    }
+  ],
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "minecraft:entities/breeze"
+    }
+  ],
+  "table": "justepicenchantments:books/breeze"
+}

@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ars_nouveau"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "ars_nouveau_apparatus",
+      "enchantment": "anti_arcanum_draco"
+    }
+  ],
+  "type": "ars_nouveau:enchantment",
+  "enchantment": "justepicenchantments:anti_arcanum_draco",
+  "level": 1,
+  "pedestalItems": [
+    {
+      "item": "minecraft:dragon_egg"
+    },
+    {
+      "item": "minecraft:dragon_egg"
+    },
+    {
+      "item": "minecraft:dragon_egg"
+    },
+    {
+      "item": "ars_nouveau:abjuration_essence"
+    },
+    {
+      "item": "ars_nouveau:abjuration_essence"
+    },
+    {
+      "tag": "c:storage_blocks/source"
+    },
+    {
+      "tag": "c:storage_blocks/source"
+    },
+    {
+      "tag": "c:storage_blocks/lapis"
+    }
+  ],
+  "sourceCost": 9000
+}

@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ars_nouveau"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "ars_nouveau_apparatus",
+      "enchantment": "noxious_allure"
+    }
+  ],
+  "type": "ars_nouveau:enchantment",
+  "enchantment": "justepicenchantments:noxious_allure",
+  "level": 3,
+  "pedestalItems": [
+    {
+      "item": "minecraft:pufferfish"
+    },
+    {
+      "item": "minecraft:pufferfish"
+    },
+    {
+      "item": "minecraft:pufferfish"
+    },
+    {
+      "item": "ars_nouveau:water_essence"
+    },
+    {
+      "item": "ars_nouveau:water_essence"
+    },
+    {
+      "tag": "c:storage_blocks/source"
+    }
+  ],
+  "sourceCost": 5000
+}

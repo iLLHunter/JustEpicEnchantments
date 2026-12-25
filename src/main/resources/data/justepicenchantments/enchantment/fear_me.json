@@ -1,0 +1,53 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "justepicenchantments:enchantment_enabled",
+      "enchantment": "fear_me"
+    }
+  ],
+  "description": {
+    "translate": "enchantment.justepicenchantments.fear_me"
+  },
+  "supported_items": "#justepicenchantments:enchantable/fear_me",
+  "weight": 2,
+  "max_level": 1,
+  "min_cost": {
+    "base": 25,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 75,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "mainhand"
+  ],
+  "effects": {
+    "minecraft:post_attack": [
+      {
+        "enchanted": "attacker",
+        "affected": "victim",
+        "effect": {
+          "type": "minecraft:apply_mob_effect",
+          "to_apply": "justepicenchantments:fear",
+          "min_duration": 60,
+          "max_duration": 60,
+          "min_amplifier": 0,
+          "max_amplifier": 0
+        },
+        "requirements": {
+          "condition": "minecraft:damage_source_properties",
+          "predicate": {
+            "tags": [
+              {
+                "id": "minecraft:is_projectile",
+                "expected": true
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

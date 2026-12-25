@@ -1,0 +1,46 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "justepicenchantments:enchantment_enabled",
+      "enchantment": "shockwave"
+    }
+  ],
+  "description": {
+    "translate": "enchantment.justepicenchantments.shockwave"
+  },
+  "supported_items": "#justepicenchantments:enchantable/shockwave",
+  "weight": 1,
+  "max_level": 5,
+  "min_cost": {
+    "base": 25,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 75,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 8,
+  "slots": [
+    "feet"
+  ],
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "id": "justepicenchantments:enchantment.shockwave",
+        "attribute": "minecraft:generic.safe_fall_distance",
+        "amount": {
+          "type": "minecraft:lookup",
+          "values": [
+            10.0,
+            20.0,
+            40.0,
+            80.0,
+            120.0
+          ],
+          "fallback": 120.0
+        },
+        "operation": "add_value"
+      }
+    ]
+  }
+}

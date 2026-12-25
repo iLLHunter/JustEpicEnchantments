@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "mysticalagriculture_enchanter",
+      "enchantment": "nightcrawler"
+    }
+  ],
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:glow_ink_sac",
+      "count": 6
+    },
+    {
+      "item": "mysticalagriculture:experience_essence",
+      "count": 48
+    }
+  ],
+  "enchantment": "justepicenchantments:nightcrawler"
+}

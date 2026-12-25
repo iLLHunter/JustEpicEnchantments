@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enchantment_infusion"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "enchantment_infusion",
+      "enchantment": "wax_reclamation"
+    }
+  ],
+  "type": "enchantment_infusion:enchantment_infusion",
+  "enchantment": "justepicenchantments:wax_reclamation",
+  "ingredients": [
+    {
+      "tag": "justepicenchantments:waxed_copper_blocks"
+    },
+    {
+      "tag": "justepicenchantments:waxed_copper_blocks"
+    },
+    {
+      "tag": "justepicenchantments:waxed_copper_blocks"
+    },
+    {
+      "tag": "minecraft:leaves"
+    },
+    {
+      "tag": "minecraft:leaves"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "input": {
+    "enchantment": "justepicenchantments:wax_reclamation",
+    "min_level": 2
+  },
+  "level": 3
+}

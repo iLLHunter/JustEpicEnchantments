@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "mysticalagriculture_enchanter",
+      "enchantment": "fear_me"
+    }
+  ],
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:jack_o_lantern",
+      "count": 48
+    },
+    {
+      "item": "mysticalagriculture:experience_essence",
+      "count": 256
+    }
+  ],
+  "enchantment": "justepicenchantments:fear_me"
+}

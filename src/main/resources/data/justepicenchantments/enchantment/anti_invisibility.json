@@ -1,0 +1,71 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "justepicenchantments:enchantment_enabled",
+      "enchantment": "anti_invisibility"
+    }
+  ],
+  "description": {
+    "translate": "enchantment.justepicenchantments.anti_invisibility"
+  },
+  "supported_items": "#justepicenchantments:enchantable/anti_invisibility",
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 25,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 75,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 8,
+  "slots": [
+    "mainhand"
+  ],
+  "effects": {
+    "minecraft:post_attack": [
+      {
+        "enchanted": "attacker",
+        "affected": "victim",
+        "effect": {
+          "type": "minecraft:apply_mob_effect",
+          "to_apply": "justepicenchantments:revealed",
+          "min_duration": 40,
+          "max_duration": 40,
+          "min_amplifier": 0,
+          "max_amplifier": 0
+        },
+        "requirements": {
+          "condition": "minecraft:any_of",
+          "terms": [
+            {
+              "condition": "minecraft:damage_source_properties",
+              "predicate": {
+                "is_direct": true,
+                "source_entity": {
+                  "equipment": {
+                    "mainhand": {
+                      "items": "#minecraft:enchantable/sword"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "condition": "minecraft:damage_source_properties",
+              "predicate": {
+                "tags": [
+                  {
+                    "id": "minecraft:is_projectile",
+                    "expected": true
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

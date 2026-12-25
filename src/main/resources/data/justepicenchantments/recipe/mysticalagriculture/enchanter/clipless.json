@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "mysticalagriculture_enchanter",
+      "enchantment": "clipless"
+    }
+  ],
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:iron_bars",
+      "count": 12
+    },
+    {
+      "item": "mysticalagriculture:experience_essence",
+      "count": 80
+    }
+  ],
+  "enchantment": "justepicenchantments:clipless"
+}

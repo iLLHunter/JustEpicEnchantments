@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ars_nouveau"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "ars_nouveau_apparatus",
+      "enchantment": "best_friend"
+    }
+  ],
+  "type": "ars_nouveau:enchantment",
+  "enchantment": "justepicenchantments:best_friend",
+  "level": 1,
+  "pedestalItems": [
+    {
+      "item": "minecraft:wolf_armor"
+    },
+    {
+      "item": "ars_nouveau:abjuration_essence"
+    },
+    {
+      "item": "ars_nouveau:abjuration_essence"
+    },
+    {
+      "tag": "c:storage_blocks/source"
+    },
+    {
+      "tag": "c:storage_blocks/source"
+    },
+    {
+      "tag": "c:storage_blocks/lapis"
+    }
+  ],
+  "sourceCost": 9000
+}

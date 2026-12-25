@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "justepicenchantments:enchantment_enabled",
+      "enchantment": "hatchet_flurry"
+    }
+  ],
+  "description": {
+    "translate": "enchantment.justepicenchantments.hatchet_flurry"
+  },
+  "supported_items": "#justepicenchantments:enchantable/hatchet_flurry",
+  "weight": 2,
+  "max_level": 1,
+  "min_cost": {
+    "base": 25,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 75,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "mainhand"
+  ],
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "id": "justepicenchantments:enchantment.hatchet_flurry",
+        "attribute": "minecraft:generic.attack_speed",
+        "amount": 1.0,
+        "operation": "add_multiplied_total"
+      }
+    ]
+  }
+}

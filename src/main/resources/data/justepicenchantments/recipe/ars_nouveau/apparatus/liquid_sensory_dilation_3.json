@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ars_nouveau"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "ars_nouveau_apparatus",
+      "enchantment": "liquid_sensory_dilation"
+    }
+  ],
+  "type": "ars_nouveau:enchantment",
+  "enchantment": "justepicenchantments:liquid_sensory_dilation",
+  "level": 3,
+  "pedestalItems": [
+    {
+      "item": "minecraft:spectral_arrow"
+    },
+    {
+      "item": "minecraft:spectral_arrow"
+    },
+    {
+      "item": "minecraft:spectral_arrow"
+    },
+    {
+      "item": "ars_nouveau:manipulation_essence"
+    },
+    {
+      "item": "ars_nouveau:manipulation_essence"
+    },
+    {
+      "tag": "c:storage_blocks/source"
+    }
+  ],
+  "sourceCost": 5000
+}

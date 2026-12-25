@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "justepicenchantments:enchantment_enabled",
+      "enchantment": "born_to_fly"
+    }
+  ],
+  "description": {
+    "translate": "enchantment.justepicenchantments.born_to_fly"
+  },
+  "supported_items": "#justepicenchantments:enchantable/born_to_fly",
+  "primary_items": "#justepicenchantments:table/born_to_fly",
+  "weight": 2,
+  "max_level": 1,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 60,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "chest"
+  ]
+}

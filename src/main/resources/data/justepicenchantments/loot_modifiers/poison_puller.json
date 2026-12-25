@@ -1,0 +1,9 @@
+{
+  "type": "justepicenchantments:poison_puller",
+  "conditions": [
+    { "condition": "neoforge:loot_table_id", "loot_table_id": "minecraft:blocks/potatoes" },
+    { "condition": "minecraft:block_state_property", "block": "minecraft:potatoes", "properties": { "age": "7" } }
+  ],
+  "from": "minecraft:potato",
+  "to": "minecraft:poisonous_potato"
+}

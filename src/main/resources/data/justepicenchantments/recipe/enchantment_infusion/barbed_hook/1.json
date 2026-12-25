@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enchantment_infusion"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "enchantment_infusion",
+      "enchantment": "barbed_hook"
+    }
+  ],
+  "type": "enchantment_infusion:enchantment_infusion",
+  "enchantment": "justepicenchantments:barbed_hook",
+  "ingredients": [
+    {
+      "item": "minecraft:cactus"
+    },
+    {
+      "item": "minecraft:dried_kelp_block"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "input": {
+    "enchantment": "justepicenchantments:barbed_hook",
+    "min_level": 0
+  },
+  "level": 1
+}

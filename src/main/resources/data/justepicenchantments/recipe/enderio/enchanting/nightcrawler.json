@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enderio"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "enderio_enchanter",
+      "enchantment": "nightcrawler"
+    }
+  ],
+  "type": "enderio:enchanting",
+  "cost_multiplier": 1,
+  "enchantment": "justepicenchantments:nightcrawler",
+  "input": {
+    "count": 4,
+    "item": "minecraft:glow_ink_sac"
+  }
+}

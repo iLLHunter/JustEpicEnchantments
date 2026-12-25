@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enchantment_infusion"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "enchantment_infusion",
+      "enchantment": "abundance"
+    }
+  ],
+  "type": "enchantment_infusion:enchantment_infusion",
+  "enchantment": "justepicenchantments:abundance",
+  "ingredients": [
+    {
+      "item": "minecraft:sea_pickle"
+    },
+    {
+      "item": "minecraft:bone_meal"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "input": {
+    "enchantment": "justepicenchantments:abundance",
+    "min_level": 0
+  },
+  "level": 1
+}

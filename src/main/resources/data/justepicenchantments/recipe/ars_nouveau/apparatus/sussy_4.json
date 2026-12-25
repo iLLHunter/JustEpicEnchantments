@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ars_nouveau"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "ars_nouveau_apparatus",
+      "enchantment": "sussy"
+    }
+  ],
+  "type": "ars_nouveau:enchantment",
+  "enchantment": "justepicenchantments:sussy",
+  "level": 4,
+  "pedestalItems": [
+    {
+      "item": "minecraft:moss_block"
+    },
+    {
+      "item": "minecraft:moss_block"
+    },
+    {
+      "item": "minecraft:moss_block"
+    },
+    {
+      "item": "ars_nouveau:earth_essence"
+    },
+    {
+      "item": "ars_nouveau:earth_essence"
+    },
+    {
+      "tag": "c:storage_blocks/source"
+    },
+    {
+      "tag": "c:storage_blocks/source"
+    }
+  ],
+  "sourceCost": 6500
+}

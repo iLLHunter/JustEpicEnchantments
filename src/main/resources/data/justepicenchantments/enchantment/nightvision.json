@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "justepicenchantments:enchantment_enabled",
+      "enchantment": "nightvision"
+    }
+  ],
+  "description": {
+    "translate": "enchantment.justepicenchantments.nightvision"
+  },
+  "supported_items": "#justepicenchantments:enchantable/nightvision",
+  "primary_items": "#justepicenchantments:table/nightvision",
+  "weight": 2,
+  "max_level": 1,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 60,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "head"
+  ]
+}

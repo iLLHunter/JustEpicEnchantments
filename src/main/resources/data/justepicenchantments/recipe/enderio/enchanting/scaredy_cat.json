@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enderio"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "enderio_enchanter",
+      "enchantment": "scaredy_cat"
+    }
+  ],
+  "type": "enderio:enchanting",
+  "cost_multiplier": 1,
+  "enchantment": "justepicenchantments:scaredy_cat",
+  "input": {
+    "count": 60,
+    "item": "minecraft:chicken"
+  }
+}

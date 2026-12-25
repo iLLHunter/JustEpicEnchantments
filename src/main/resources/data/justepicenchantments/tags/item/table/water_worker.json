@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#minecraft:foot_armor",
+    {
+      "id": "#c:armors/boots",
+      "required": false
+    }
+  ]
+}

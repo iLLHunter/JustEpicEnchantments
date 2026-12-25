@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "justepicenchantments:noxious_allure",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:double_hook",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:abundance",
+      "required": false
+    }
+  ]
+}

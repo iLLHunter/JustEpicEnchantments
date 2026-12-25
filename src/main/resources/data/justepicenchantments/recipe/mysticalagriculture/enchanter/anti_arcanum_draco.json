@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "mysticalagriculture_enchanter",
+      "enchantment": "anti_arcanum_draco"
+    }
+  ],
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:dragon_egg",
+      "count": 3
+    },
+    {
+      "item": "mysticalagriculture:experience_essence",
+      "count": 256
+    }
+  ],
+  "enchantment": "justepicenchantments:anti_arcanum_draco"
+}

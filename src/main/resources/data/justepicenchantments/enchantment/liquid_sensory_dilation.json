@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "justepicenchantments:enchantment_enabled",
+      "enchantment": "liquid_sensory_dilation"
+    }
+  ],
+  "description": {
+    "translate": "enchantment.justepicenchantments.liquid_sensory_dilation"
+  },
+  "supported_items": "#justepicenchantments:enchantable/liquid_sensory_dilation",
+  "primary_items": "#justepicenchantments:table/liquid_sensory_dilation",
+  "weight": 2,
+  "max_level": 3,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 40,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "head"
+  ]
+}

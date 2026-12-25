@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enderio"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "enderio_enchanter",
+      "enchantment": "wax_reclamation"
+    }
+  ],
+  "type": "enderio:enchanting",
+  "cost_multiplier": 1,
+  "enchantment": "justepicenchantments:wax_reclamation",
+  "input": {
+    "count": 2,
+    "tag": "justepicenchantments:waxed_copper_blocks"
+  }
+}

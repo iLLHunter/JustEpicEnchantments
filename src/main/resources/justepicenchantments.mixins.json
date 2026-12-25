@@ -1,0 +1,45 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "justepicenchantments.mixin",
+  "plugin": "justepicenchantments.mixin.MixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ApplyMobEffectMixin",
+    "ArmadilloMixin",
+    "BrushableBlockEntityMixin",
+    "ClipContextMixin",
+    "EntityMixin",
+    "FenceBlockMixin",
+    "FishingHookMixin",
+    "ItemStackExtensionMixin",
+    "ItemStackMixin",
+    "LivingEntityAccessor",
+    "LivingEntityMixin",
+    "LootPoolEntryContainerMixin",
+    "MobEffectInstanceMixin",
+    "MobMixin",
+    "NestedLootTableAccessor",
+    "NestedLootTableMixin",
+    "PhantomSweepAttackGoalMixin",
+    "PlayerDigSpeedMixin",
+    "PlayerMixin",
+    "ServerGamePacketListenerImplMixin",
+    "ServerPlayerGameModeMixin",
+    "ShulkerAccessor",
+    "ShulkerMixin",
+    "TagLoaderMixin",
+    "WolfMixin"
+  ],
+  "client": [
+    "client.EntityRenderDistanceMixin",
+    "client.GameRendererMixin",
+    "client.LivingEntityRendererMixin",
+    "client.MinecraftMixin",
+    "client.MultiPlayerGameModeAccessor",
+    "client.MultiPlayerGameModeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

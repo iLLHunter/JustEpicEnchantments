@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "mysticalagriculture_enchanter",
+      "enchantment": "double_hook"
+    }
+  ],
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:tripwire_hook",
+      "count": 5
+    },
+    {
+      "item": "mysticalagriculture:experience_essence",
+      "count": 32
+    }
+  ],
+  "enchantment": "justepicenchantments:double_hook"
+}

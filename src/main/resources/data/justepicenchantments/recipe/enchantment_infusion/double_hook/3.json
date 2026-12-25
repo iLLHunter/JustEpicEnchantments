@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enchantment_infusion"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "enchantment_infusion",
+      "enchantment": "double_hook"
+    }
+  ],
+  "type": "enchantment_infusion:enchantment_infusion",
+  "enchantment": "justepicenchantments:double_hook",
+  "ingredients": [
+    {
+      "item": "minecraft:tripwire_hook"
+    },
+    {
+      "item": "minecraft:tripwire_hook"
+    },
+    {
+      "item": "minecraft:tripwire_hook"
+    },
+    {
+      "item": "minecraft:dried_kelp_block"
+    },
+    {
+      "item": "minecraft:dried_kelp_block"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "input": {
+    "enchantment": "justepicenchantments:double_hook",
+    "min_level": 2
+  },
+  "level": 3
+}

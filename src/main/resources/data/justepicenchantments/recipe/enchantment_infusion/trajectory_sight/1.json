@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enchantment_infusion"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "enchantment_infusion",
+      "enchantment": "trajectory_sight"
+    }
+  ],
+  "type": "enchantment_infusion:enchantment_infusion",
+  "enchantment": "justepicenchantments:trajectory_sight",
+  "ingredients": [
+    {
+      "item": "minecraft:spyglass"
+    },
+    {
+      "item": "minecraft:phantom_membrane"
+    },
+    {
+      "item": "minecraft:phantom_membrane"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "minecraft:lapis_block"
+    }
+  ],
+  "input": {
+    "enchantment": "justepicenchantments:trajectory_sight",
+    "min_level": 0
+  },
+  "level": 1
+}

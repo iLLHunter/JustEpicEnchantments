@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "justepicenchantments:enchantment_enabled",
+      "enchantment": "wax_reclamation"
+    }
+  ],
+  "description": {
+    "translate": "enchantment.justepicenchantments.wax_reclamation"
+  },
+  "supported_items": "#justepicenchantments:enchantable/wax_reclamation",
+  "weight": 5,
+  "max_level": 4,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 8
+  },
+  "max_cost": {
+    "base": 51,
+    "per_level_above_first": 8
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "mainhand"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "justepicenchantments:enchantment_enabled",
+          "enchantment": "brutal_interruption"
+        },
+        {
+          "type": "justepicenchantments:enchantment_enabled",
+          "enchantment": "liquid_sensory_dilation"
+        },
+        {
+          "type": "justepicenchantments:enchantment_enabled",
+          "enchantment": "shieldbreaker"
+        }
+      ]
+    }
+  ],
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "minecraft:chests/nether_bridge"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "minecraft:chests/bastion_other"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "minecraft:chests/bastion_bridge"
+        }
+      ]
+    }
+  ],
+  "table": "justepicenchantments:books/nether_fortress_and_bastion"
+}

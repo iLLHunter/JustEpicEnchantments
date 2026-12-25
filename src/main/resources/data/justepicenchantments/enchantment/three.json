@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "justepicenchantments:enchantment_enabled",
+      "enchantment": "three"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gascraft"
+    }
+  ],
+  "description": {
+    "translate": "enchantment.justepicenchantments.three"
+  },
+  "supported_items": "#justepicenchantments:enchantable/three",
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 25,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 75,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 8,
+  "slots": [
+    "mainhand"
+  ]
+}

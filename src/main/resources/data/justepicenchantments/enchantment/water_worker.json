@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "justepicenchantments:enchantment_enabled",
+      "enchantment": "water_worker"
+    }
+  ],
+  "description": {
+    "translate": "enchantment.justepicenchantments.water_worker"
+  },
+  "supported_items": "#justepicenchantments:enchantable/water_worker",
+  "primary_items": "#justepicenchantments:table/water_worker",
+  "weight": 2,
+  "max_level": 1,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 41,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "feet"
+  ]
+}

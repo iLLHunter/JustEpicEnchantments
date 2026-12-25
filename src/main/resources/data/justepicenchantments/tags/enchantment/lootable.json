@@ -1,0 +1,80 @@
+{
+  "values": [
+    {
+      "id": "justepicenchantments:noxious_allure",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:poison_puller",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:born_to_fly",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:water_worker",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:frostproof",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:nightvision",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:threatsense",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:magnetic",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:culling",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:indivisible",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:wingless",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:precision_hewing",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:jointless",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:partitioner",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:hooked_edge",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:wax_reclamation",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:blast_shelter",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:trajectory_sight",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:sussy",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "mysticalagriculture_enchanter",
+      "enchantment": "magnetic"
+    }
+  ],
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:compass",
+      "count": 4
+    },
+    {
+      "item": "mysticalagriculture:experience_essence",
+      "count": 60
+    }
+  ],
+  "enchantment": "justepicenchantments:magnetic"
+}

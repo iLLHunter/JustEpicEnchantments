@@ -1,0 +1,48 @@
+{
+  "values": [
+    {
+      "id": "justepicenchantments:best_friend",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:bleeding_wounds",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:hexless",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:junkless",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:liquid_sensory_dilation",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:pierceless",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:scaredy_cat",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:shell_strike",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:shockwave",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:shieldbreaker",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:three",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "mysticalagriculture_enchanter",
+      "enchantment": "scaredy_cat"
+    }
+  ],
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:chicken",
+      "count": 64
+    },
+    {
+      "item": "mysticalagriculture:experience_essence",
+      "count": 256
+    }
+  ],
+  "enchantment": "justepicenchantments:scaredy_cat"
+}

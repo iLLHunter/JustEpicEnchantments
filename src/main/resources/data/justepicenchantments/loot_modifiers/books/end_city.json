@@ -1,0 +1,61 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "justepicenchantments:enchantment_enabled",
+          "enchantment": "best_friend"
+        },
+        {
+          "type": "justepicenchantments:enchantment_enabled",
+          "enchantment": "bleeding_wounds"
+        },
+        {
+          "type": "justepicenchantments:enchantment_enabled",
+          "enchantment": "hexless"
+        },
+        {
+          "type": "justepicenchantments:enchantment_enabled",
+          "enchantment": "junkless"
+        },
+        {
+          "type": "justepicenchantments:enchantment_enabled",
+          "enchantment": "liquid_sensory_dilation"
+        },
+        {
+          "type": "justepicenchantments:enchantment_enabled",
+          "enchantment": "pierceless"
+        },
+        {
+          "type": "justepicenchantments:enchantment_enabled",
+          "enchantment": "scaredy_cat"
+        },
+        {
+          "type": "justepicenchantments:enchantment_enabled",
+          "enchantment": "shell_strike"
+        },
+        {
+          "type": "justepicenchantments:enchantment_enabled",
+          "enchantment": "shockwave"
+        },
+        {
+          "type": "justepicenchantments:enchantment_enabled",
+          "enchantment": "shieldbreaker"
+        },
+        {
+          "type": "justepicenchantments:enchantment_enabled",
+          "enchantment": "three"
+        }
+      ]
+    }
+  ],
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "minecraft:chests/end_city_treasure"
+    }
+  ],
+  "table": "justepicenchantments:books/end_city"
+}

@@ -1,0 +1,10 @@
+{
+  "values": [
+    "#minecraft:enchantable/sword",
+    "#minecraft:axes",
+    {
+      "id": "#c:tools/axe",
+      "required": false
+    }
+  ]
+}

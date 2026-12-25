@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "mysticalagriculture_enchanter",
+      "enchantment": "wardenless"
+    }
+  ],
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:echo_shard",
+      "count": 8
+    },
+    {
+      "item": "mysticalagriculture:experience_essence",
+      "count": 256
+    }
+  ],
+  "enchantment": "justepicenchantments:wardenless"
+}

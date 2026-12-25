@@ -1,0 +1,8 @@
+{
+  "values": [
+    "#minecraft:fishes"
+  ],
+  "remove": [
+    "minecraft:pufferfish"
+  ]
+}

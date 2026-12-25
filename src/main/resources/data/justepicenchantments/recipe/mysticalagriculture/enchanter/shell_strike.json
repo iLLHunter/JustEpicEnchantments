@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "mysticalagriculture_enchanter",
+      "enchantment": "shell_strike"
+    }
+  ],
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:shulker_shell",
+      "count": 2
+    },
+    {
+      "item": "mysticalagriculture:experience_essence",
+      "count": 128
+    }
+  ],
+  "enchantment": "justepicenchantments:shell_strike"
+}

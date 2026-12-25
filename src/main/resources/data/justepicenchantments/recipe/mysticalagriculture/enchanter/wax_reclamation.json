@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "mysticalagriculture_enchanter",
+      "enchantment": "wax_reclamation"
+    }
+  ],
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "tag": "justepicenchantments:waxed_copper_blocks",
+      "count": 4
+    },
+    {
+      "item": "mysticalagriculture:experience_essence",
+      "count": 48
+    }
+  ],
+  "enchantment": "justepicenchantments:wax_reclamation"
+}

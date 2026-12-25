@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "mysticalagriculture_enchanter",
+      "enchantment": "trajectory_sight"
+    }
+  ],
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:spyglass",
+      "count": 1
+    },
+    {
+      "item": "mysticalagriculture:experience_essence",
+      "count": 128
+    }
+  ],
+  "enchantment": "justepicenchantments:trajectory_sight"
+}

@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "mysticalagriculture_enchanter",
+      "enchantment": "hooked_edge"
+    }
+  ],
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:sticky_piston",
+      "count": 8
+    },
+    {
+      "item": "mysticalagriculture:experience_essence",
+      "count": 192
+    }
+  ],
+  "enchantment": "justepicenchantments:hooked_edge"
+}

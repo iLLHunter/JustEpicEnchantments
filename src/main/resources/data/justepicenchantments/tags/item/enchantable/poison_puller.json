@@ -1,0 +1,6 @@
+{
+  "values": [
+    "#minecraft:hoes",
+    { "id": "#c:tools/hoe", "required": false }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "justepicenchantments:brutal_interruption",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:liquid_sensory_dilation",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:shieldbreaker",
+      "required": false
+    }
+  ]
+}

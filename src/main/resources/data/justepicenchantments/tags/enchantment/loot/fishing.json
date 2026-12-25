@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "justepicenchantments:abundance",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:barbed_hook",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:double_hook",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:nightcrawler",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:pristine_recovery",
+      "required": false
+    }
+  ]
+}

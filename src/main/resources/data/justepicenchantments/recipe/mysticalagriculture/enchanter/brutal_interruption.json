@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "justepicenchantments:recipe_enabled",
+      "integration": "mysticalagriculture_enchanter",
+      "enchantment": "brutal_interruption"
+    }
+  ],
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:crossbow",
+      "count": 1
+    },
+    {
+      "item": "mysticalagriculture:experience_essence",
+      "count": 192
+    }
+  ],
+  "enchantment": "justepicenchantments:brutal_interruption"
+}

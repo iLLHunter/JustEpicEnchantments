@@ -1,0 +1,104 @@
+{
+  "values": [
+    {
+      "id": "justepicenchantments:witherless",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:wardenless",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:frostproof",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:pierceless",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:scute_looting",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:best_friend",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:hexless",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:scaredy_cat",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:fear_me",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:anti_arcanum_draco",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:forkless",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:shockwave",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:threatsense",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:pristine_recovery",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:junkless",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:shell_strike",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:anti_invisibility",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:webcleaver",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:clipless",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:bleeding_wounds",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:hatchet_flurry",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:hatchet_fury",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:three",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:shieldbreaker",
+      "required": false
+    },
+    {
+      "id": "justepicenchantments:trajectory_sight",
+      "required": false
+    }
+  ]
+}

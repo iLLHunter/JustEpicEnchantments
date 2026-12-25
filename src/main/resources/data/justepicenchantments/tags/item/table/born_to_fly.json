@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#minecraft:chest_armor",
+    {
+      "id": "#c:armors/chestplates",
+      "required": false
+    }
+  ]
+}

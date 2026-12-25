@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "justepicenchantments:enchantment_enabled",
+      "enchantment": "poison_puller"
+    }
+  ],
+  "description": {
+    "translate": "enchantment.justepicenchantments.poison_puller"
+  },
+  "supported_items": "#justepicenchantments:enchantable/poison_puller",
+  "weight": 5,
+  "max_level": 5,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 8
+  },
+  "max_cost": {
+    "base": 51,
+    "per_level_above_first": 8
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "mainhand"
+  ]
+}

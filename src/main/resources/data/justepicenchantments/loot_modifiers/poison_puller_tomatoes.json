@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    { "type": "neoforge:mod_loaded", "modid": "farmersdelight" }
+  ],
+  "type": "justepicenchantments:poison_puller",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        { "condition": "neoforge:loot_table_id", "loot_table_id": "farmersdelight:blocks/tomatoes" },
+        { "condition": "neoforge:loot_table_id", "loot_table_id": "farmersdelight:blocks/tomatoes_on_rope" }
+      ]
+    }
+  ],
+  "from": "farmersdelight:tomato",
+  "to": "farmersdelight:rotten_tomato"
+}

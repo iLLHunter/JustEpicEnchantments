@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "justepicenchantments:enchantment_enabled",
+      "enchantment": "abundance"
+    }
+  ],
+  "description": {
+    "translate": "enchantment.justepicenchantments.abundance"
+  },
+  "exclusive_set": "#justepicenchantments:exclusive_set/fish_catch",
+  "supported_items": "#justepicenchantments:enchantable/abundance",
+  "weight": 2,
+  "max_level": 6,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 6
+  },
+  "max_cost": {
+    "base": 51,
+    "per_level_above_first": 6
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "hand"
+  ]
+}
